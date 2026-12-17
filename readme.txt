@@ -4,7 +4,7 @@ Tags: demo, one page, parallax, social, portfolio
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.1
+Stable tag: 2.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,12 @@ Currently it works only with Illdy theme.
 You can still use Illdy theme without this plugin but you won't be able to import demo content and use theme specific widgets that you see on front page of theme demo.
 
 == Changelog ==
+
+= 2.3.2 =
+* Security: The text editors of the Parallax, Person, Service and Testimonial widgets now show the text exactly as it was saved. A tag written as text, such as `<strong>`, turned into real markup when the widget was opened again, after the filter for unsafe HTML had already run. Saving the widget then also changed the text on your site.
+* Security: Every step of the demo import now checks that it is run by an administrator. On sites with Illdy 2.1.6 or older, other people could start the import and overwrite the Customizer settings and the home page. If you use such an old version of the theme, please update it too.
+* Fixed: The demo import used a draft called "Front Page" or "Blog" if there was one, and visitors then saw "Page not found" instead of the home page. It now only uses published pages.
+* Fixed: Project widget images did not show when their address contained parentheses.
 
 = 2.3.1 =
 * Removed Google+ from the icon list in the widgets. Google+ shut down in 2019.
