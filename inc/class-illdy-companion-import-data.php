@@ -127,7 +127,7 @@ class Illdy_Companion_Import_Data {
 		$existing = new WP_Query(
 			array(
 				'post_type'              => 'page',
-				'post_status'            => array( 'publish', 'draft' ),
+				'post_status'            => 'publish',
 				'title'                  => $title,
 				'posts_per_page'         => 1,
 				'no_found_rows'          => true,
