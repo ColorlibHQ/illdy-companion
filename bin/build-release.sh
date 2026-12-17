@@ -51,6 +51,7 @@ rsync -a \
 	--exclude 'node_modules' \
 	--exclude 'bin' \
 	--exclude 'dist' \
+	--exclude 'tests' \
 	--exclude 'CLAUDE.md' \
 	--exclude '*.md' \
 	--exclude '.claude' \
