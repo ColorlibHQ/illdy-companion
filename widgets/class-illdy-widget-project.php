@@ -95,7 +95,7 @@ class Illdy_Widget_Project extends WP_Widget {
 			? '<span class="screen-reader-text">' . esc_html( $instance['title'] ) . '</span>'
 			: '';
 
-		$output = '<a href="' . esc_url( $url ) . '" title="' . esc_attr( $instance['title'] ) . '" class="' . esc_attr( $class ) . '" data-fancybox="gallery" style="background-image: url(' . esc_url( $background ) . ');"><span class="project-overlay"></span>' . $label . '</a>';
+		$output = '<a href="' . esc_url( $url ) . '" title="' . esc_attr( $instance['title'] ) . '" class="' . esc_attr( $class ) . '" data-fancybox="gallery" style="background-image: url(&quot;' . esc_url( $background ) . '&quot;);"><span class="project-overlay"></span>' . $label . '</a>';
 
 		echo $output; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $output is assembled from esc_url(), esc_attr() and esc_html() above.
 
