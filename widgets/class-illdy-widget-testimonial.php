@@ -106,9 +106,7 @@ class Illdy_Widget_Testimonial extends WP_Widget {
 
 		<p class="illdy-editor-container">
 			<label for="<?php echo esc_attr( $this->get_field_id( 'testimonial' ) ); ?>"><?php esc_html_e( 'Testimonial:', 'illdy-companion' ); ?></label>
-			<textarea class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'testimonial' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'testimonial' ) ); ?>">
-					<?php echo wp_kses_post( $instance['testimonial'] ); ?>
-			</textarea>
+			<textarea class="widefat" id="<?php echo esc_attr( $this->get_field_id( 'testimonial' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'testimonial' ) ); ?>"><?php echo esc_textarea( $instance['testimonial'] ); ?></textarea>
 		</p>
 		<?php
 	}
