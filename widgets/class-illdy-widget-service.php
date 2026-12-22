@@ -153,7 +153,7 @@ class Illdy_Widget_Service extends WP_Widget {
 
 		<p class="illdy-editor-container">
 			<label for="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>"><?php esc_html_e( 'Entry:', 'illdy-companion' ); ?></label>
-			<textarea class="widefat" rows="16" cols="20" id="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'entry' ) ); ?>"><?php echo wp_kses_post( $instance['entry'] ); ?></textarea>
+			<textarea class="widefat" rows="16" cols="20" id="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>" name="<?php echo esc_attr( $this->get_field_name( 'entry' ) ); ?>"><?php echo esc_textarea( $instance['entry'] ); ?></textarea>
 		</p>        </p>
 
 		<p>

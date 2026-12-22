@@ -5,7 +5,7 @@ over **SVN**, and to GitHub as a tagged release. Unlike the theme, a plugin upda
 live the moment it is committed — there is no review queue between you and every
 installed site, so the checks below matter.
 
-Current version: **2.3.1** (WordPress 7.2, PHP 7.4+).
+Current version: **2.3.2** (WordPress 7.2, PHP 7.4+).
 
 ## Before you build
 
@@ -30,7 +30,12 @@ Then, in order:
      --domain=illdy-companion --exclude=node_modules
    ```
    It must finish with no `Warning:` lines.
-3. **Run Plugin Check** — the same tool the directory runs:
+3. **Run the regression test** on a disposable site with the Illdy theme active and
+   `WP_ENVIRONMENT_TYPE` set to `local`. It replaces the front page settings:
+   ```bash
+   wp eval-file tests/regression.php
+   ```
+4. **Run Plugin Check** — the same tool the directory runs:
    ```bash
    wp plugin check illdy-companion
    ```

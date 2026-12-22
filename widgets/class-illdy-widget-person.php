@@ -185,7 +185,7 @@ class Illdy_Widget_Person extends WP_Widget {
 
 		<p class="illdy-editor-container">
 			<label for="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>"><?php esc_html_e( 'Entry:', 'illdy-companion' ); ?></label>
-			<textarea name="<?php echo esc_attr( $this->get_field_name( 'entry' ) ); ?>" id="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>" class="widefat"><?php echo wp_kses_post( $instance['entry'] ); ?></textarea>
+			<textarea name="<?php echo esc_attr( $this->get_field_name( 'entry' ) ); ?>" id="<?php echo esc_attr( $this->get_field_id( 'entry' ) ); ?>" class="widefat"><?php echo esc_textarea( $instance['entry'] ); ?></textarea>
 		</p>
 
 		<p>
